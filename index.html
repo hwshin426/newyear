@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>새해 편지가 도착했어요</title>
+<meta name="description" content="봉투를 눌러 편지를 꺼내 보세요.">
+<!-- 카카오톡 등에서 링크 미리보기에 뜨는 문구 -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="새해 편지가 도착했어요">
+<meta property="og:description" content="봉투를 눌러 편지를 꺼내 보세요.">
+<style>
+/* 부크크고딕 Bold (제작: 부크크) */
+@font-face{font-family:'BookkGothic';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkGothic-Bd.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{--ink:#5c1735;--sub:#74405a;--bg:#f9d7e1;--panel:#fff;--line:#c98aa5;--accent:#b02460}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{font-weight:700;font-family:'BookkGothic',"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+/* 흩날리는 별 */
+.stars{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.stars{transition:opacity .8s}
+.stars.gone{opacity:0;visibility:hidden;transition:opacity .8s,visibility 0s .8s}
+.stars i{position:absolute;top:0;left:var(--x);width:var(--s);height:var(--s);transform:translate3d(0,var(--y),0);animation:fall var(--d) linear var(--w) infinite}
+.stars svg{display:block;width:100%;height:100%;transform:rotate(var(--r));animation:spin var(--p) ease-in-out infinite alternate}
+@keyframes fall{from{transform:translate3d(0,-8vh,0)}to{transform:translate3d(var(--m),108vh,0)}}
+@keyframes spin{from{transform:translateX(-12px) rotate(-40deg)}to{transform:translateX(12px) rotate(70deg)}}
+main{position:relative;z-index:1;max-width:440px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:20px;line-height:1.4;margin-bottom:16px;text-align:center}
+
+:root{--frame:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22840%22 height=%22840%22 viewBox=%22-10 -10 280 280%22%3E%3CclipPath id=%22sh%22%3E%3Cpath d=%22M30 -6H230Q266 -6 266 30V230Q266 266 230 266H30Q-6 266 -6 230V30Q-6 -6 30 -6Z%22/%3E%3C/clipPath%3E%3Cpath d=%22M30 -6H230Q266 -6 266 30V230Q266 266 230 266H30Q-6 266 -6 230V30Q-6 -6 30 -6Z%22 fill=%22%23fff%22/%3E%3Cg clip-path=%22url(%23sh)%22%3E%3C/g%3E%3Cpath d=%22M30 -6H230Q266 -6 266 30V230Q266 266 230 266H30Q-6 266 -6 230V30Q-6 -6 30 -6Z%22 fill=%22none%22 stroke=%22%232b2233%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Cg transform=%22rotate(0 130 130)%22%3E%3Cpath d=%22M26 26L46 26.9L49 27.7L52 28.5L55 29.3L58 30.1L61 30.7L64 31.1L67 31.4L70 31.5L73 31.4L76 31.1L79 30.7L82 30.1L85 29.3L88 28.5L91 27.7L94 26.9L97 26.2L100 25.5L103 25L106 24.7L109 24.5L112 24.5L115 24.8L118 25.2L121 25.7L124 26.4L127 27.2L130 28L133 28.8L136 29.6L139 30.3L142 30.8L145 31.2L148 31.5L151 31.5L154 31.3L157 31L160 30.5L163 29.8L166 29.1L169 28.3L172 27.5L175 26.7L178 25.9L181 25.3L184 24.9L187 24.6L190 24.5L193 24.6L196 24.9L199 25.3L202 25.9L205 26.7L208 27.5L211 28.3L214 29.1L234 26%22 fill=%22none%22 stroke=%22%232b2233%22 stroke-width=%221.5%22 stroke-linejoin=%22round%22/%3E%3C/g%3E%3Cg transform=%22rotate(90 130 130)%22%3E%3Cpath d=%22M26 26L46 26.9L49 27.7L52 28.5L55 29.3L58 30.1L61 30.7L64 31.1L67 31.4L70 31.5L73 31.4L76 31.1L79 30.7L82 30.1L85 29.3L88 28.5L91 27.7L94 26.9L97 26.2L100 25.5L103 25L106 24.7L109 24.5L112 24.5L115 24.8L118 25.2L121 25.7L124 26.4L127 27.2L130 28L133 28.8L136 29.6L139 30.3L142 30.8L145 31.2L148 31.5L151 31.5L154 31.3L157 31L160 30.5L163 29.8L166 29.1L169 28.3L172 27.5L175 26.7L178 25.9L181 25.3L184 24.9L187 24.6L190 24.5L193 24.6L196 24.9L199 25.3L202 25.9L205 26.7L208 27.5L211 28.3L214 29.1L234 26%22 fill=%22none%22 stroke=%22%232b2233%22 stroke-width=%221.5%22 stroke-linejoin=%22round%22/%3E%3C/g%3E%3Cg transform=%22rotate(180 130 130)%22%3E%3Cpath d=%22M26 26L46 26.9L49 27.7L52 28.5L55 29.3L58 30.1L61 30.7L64 31.1L67 31.4L70 31.5L73 31.4L76 31.1L79 30.7L82 30.1L85 29.3L88 28.5L91 27.7L94 26.9L97 26.2L100 25.5L103 25L106 24.7L109 24.5L112 24.5L115 24.8L118 25.2L121 25.7L124 26.4L127 27.2L130 28L133 28.8L136 29.6L139 30.3L142 30.8L145 31.2L148 31.5L151 31.5L154 31.3L157 31L160 30.5L163 29.8L166 29.1L169 28.3L172 27.5L175 26.7L178 25.9L181 25.3L184 24.9L187 24.6L190 24.5L193 24.6L196 24.9L199 25.3L202 25.9L205 26.7L208 27.5L211 28.3L214 29.1L234 26%22 fill=%22none%22 stroke=%22%232b2233%22 stroke-width=%221.5%22 stroke-linejoin=%22round%22/%3E%3C/g%3E%3Cg transform=%22rotate(270 130 130)%22%3E%3Cpath d=%22M26 26L46 26.9L49 27.7L52 28.5L55 29.3L58 30.1L61 30.7L64 31.1L67 31.4L70 31.5L73 31.4L76 31.1L79 30.7L82 30.1L85 29.3L88 28.5L91 27.7L94 26.9L97 26.2L100 25.5L103 25L106 24.7L109 24.5L112 24.5L115 24.8L118 25.2L121 25.7L124 26.4L127 27.2L130 28L133 28.8L136 29.6L139 30.3L142 30.8L145 31.2L148 31.5L151 31.5L154 31.3L157 31L160 30.5L163 29.8L166 29.1L169 28.3L172 27.5L175 26.7L178 25.9L181 25.3L184 24.9L187 24.6L190 24.5L193 24.6L196 24.9L199 25.3L202 25.9L205 26.7L208 27.5L211 28.3L214 29.1L234 26%22 fill=%22none%22 stroke=%22%232b2233%22 stroke-width=%221.5%22 stroke-linejoin=%22round%22/%3E%3C/g%3E%3Cpath d=%22M69.5 19.8L71.9 27.1L80.6 28.7L72.7 33.5L74.3 41.9L67.3 36.2L59.8 40.5L62.7 32.6L57 26.3L65.5 27.3Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M97.5 17.3L101 21.6L105.9 21.4L103.5 25.6L106.4 29.4L101.2 28.4L98.7 32.5L97.5 27.7L91.3 26.5L97 23.6Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M133.7 17.9L135.6 23.8L145.3 26.3L136.8 30.6L139.6 39.6L131.3 34L124.3 36.7L126.1 29.9L120.2 24.6L128.6 23.7Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M166.4 21.6L166.8 26.9L172.2 28.9L167.7 31.6L167.1 37.7L162.7 33.6L157.3 35L160.3 29.6L158.1 25.2L162.8 25.9Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M195.7 15.2L197.3 20.8L204.4 22.8L198.5 26.9L199 34.4L193.7 29.1L188.3 32.2L188.9 26.3L183.8 21L191 20.3Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M86.8 28.2Q87.4 29.6 86.8 31Q86.3 32.5 84.7 32.5Q83.2 32.6 82.1 31.9Q81.1 31.1 81.1 29.6Q81.2 28.1 82.2 27.1Q83.2 26.1 84.7 26.4Q86.3 26.8 86.8 28.2Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M118.6 23.6Q119.2 24.9 118.6 26.1Q118.1 27.3 116.7 27.8Q115.4 28.3 114.2 27.2Q113.1 26.2 113 24.8Q113 23.5 114.1 22.5Q115.3 21.6 116.7 21.9Q118.1 22.2 118.6 23.6Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M150.8 30Q151.8 31.5 150.9 32.9Q150 34.3 148.6 34.7Q147.3 35.1 146.3 34Q145.3 32.8 145 31.4Q144.6 29.9 145.9 29.2Q147.2 28.5 148.5 28.5Q149.9 28.5 150.8 30Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M182.6 24.2Q183 25.5 182.5 26.9Q182 28.4 180.6 28.8Q179.2 29.2 178 28.1Q176.8 27 176.7 25.5Q176.6 24.1 178 23Q179.3 21.8 180.8 22.3Q182.3 22.8 182.6 24.2Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M24.6 13.2L28.5 21.1L38.3 19.5L32.8 27.9L35.8 36.9L26.7 32.7L17.6 39.5L19.8 28.3L13.6 23.2L21.8 21.4Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M225 57.3L230.2 62.9L239.3 60.5L233.7 68.4L237.3 74.9L230.4 73.6L223.5 78.9L224.6 70.4L218.1 67.4L224.3 64.8Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M232 91.9L235.9 96.3L240.2 95.8L238.1 100.5L240.6 105.4L235.7 103.9L231.2 108.3L231.7 102L227.1 99.5L232 97.7Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M227.3 121.6L233.7 126.5L241.1 125.3L237.3 131.5L240.8 137.8L233.4 137.6L228.9 142.2L227.5 134.5L220.7 131.7L227.3 129.3Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M230.7 154.7L232.3 161.2L237.7 160.7L234.5 165.3L236 169.9L230.3 167.4L226.5 170.9L227 165L223.2 161.7L228.3 161.2Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M236.7 182.5L238.7 189.9L246.8 191L240.2 196.4L241.1 202L234.8 199.2L228.4 202.9L231.4 195L226.7 191.2L232.3 189.6Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M233.3 82.6Q233.9 84 233.3 85.3Q232.7 86.5 231.2 87Q229.6 87.4 228.4 86.3Q227.2 85.3 227.2 84Q227.1 82.7 228.4 81.6Q229.7 80.6 231.2 80.9Q232.6 81.1 233.3 82.6Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M237.6 114.6Q238.3 116 237.8 117.1Q237.3 118.3 235.8 118.7Q234.3 119.1 233.2 118.2Q232.2 117.4 232.1 116Q231.9 114.7 233.2 113.9Q234.4 113.1 235.7 113.2Q237 113.3 237.6 114.6Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M231.5 146.5Q232.3 148 231.5 149.3Q230.6 150.5 229.2 150.8Q227.8 151.1 226.8 150.3Q225.8 149.4 225.8 148.1Q225.7 146.7 226.8 145.5Q227.9 144.4 229.3 144.7Q230.8 145 231.5 146.5Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M237.5 178.6Q238.1 180 237.3 181.2Q236.4 182.3 235 182.9Q233.6 183.4 232.5 182.4Q231.3 181.3 231.2 179.9Q231.2 178.5 232.5 177.8Q233.8 177 235.3 177.1Q236.8 177.3 237.5 178.6Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M231.8 13.8L237.2 20.9L245.5 20.8L240.2 27L242.7 35.4L235 32.1L228.6 37L229 28.3L219.4 22.3L229.4 20.6Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M189 217.7L193.7 223.1L202.4 220.6L197.9 229.1L202.5 235.8L193 234L187.5 239.6L187.2 231.6L180.4 227.7L187.8 225.2Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M161.2 226L162.4 231.5L167.6 232.2L163.5 235.9L164.3 240.3L160 238.2L155.2 241L156.5 235.1L152.2 231.8L158.1 231.5Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M125.5 220.2L130.4 226.6L139.6 224.7L132.6 232.2L135.7 238.9L129 237.2L123.8 243.5L123.5 234.2L116.2 230.4L123.7 227.7Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M92.9 222L97.2 226.7L101.9 225.6L100.2 229.9L104.4 234.8L97.6 233.8L94 237.5L92.8 233.1L88.3 231.1L92.2 228.4Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M63 224.8L67.4 230.7L74 230L71.3 235.1L74.7 241.1L67.6 240.2L61.7 245.8L62 238L55.3 236L61.9 232.4Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M178.6 229.3Q179.2 230.4 178.6 231.8Q178 233.3 176.6 233.5Q175.3 233.8 174.3 232.8Q173.3 231.8 173.3 230.4Q173.2 229 174.3 227.9Q175.3 226.7 176.7 227.4Q178 228.2 178.6 229.3Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M146.7 233.7Q147.1 235.1 146.6 236.5Q146.2 238 144.7 238.4Q143.3 238.8 142 237.7Q140.7 236.6 140.8 235.2Q140.9 233.7 142.1 233Q143.3 232.3 144.8 232.3Q146.4 232.2 146.7 233.7Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M114.8 227.3Q115.3 228.5 114.7 229.9Q114.1 231.3 112.7 231.7Q111.3 232 110.3 231Q109.3 230 109.1 228.5Q108.9 227 110.1 226.3Q111.2 225.6 112.7 225.8Q114.3 226 114.8 227.3Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M82.8 233.3Q83.4 234.5 82.9 235.6Q82.4 236.8 80.8 237.2Q79.3 237.6 78 236.7Q76.7 235.9 76.7 234.4Q76.6 232.9 78 231.9Q79.3 231 80.7 231.6Q82.2 232.1 82.8 233.3Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M232.2 221.6L237.4 228.9L247.3 227.5L239.4 235.6L242.3 243.9L234.4 240.7L226.3 246.1L227.9 237.2L219.8 232L230.4 229.3Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M31.6 180L34.2 187.8L43.2 188.9L36.7 193.3L38 201.9L31.2 196.8L24.5 202.6L27.1 193.7L19.1 189L28.8 188.1Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M26.6 151.8L28 157.3L33.5 159.3L28.3 161.6L29.3 167.8L24.9 163.8L19.1 165.9L22.1 160.3L18.1 155.4L23.8 156.6Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M27.9 116.6L31.2 123.7L40.3 124.2L33.8 129.4L35.6 136.3L28.8 133.3L22.4 138.4L23.5 130.4L17.5 124.6L24.4 123.5Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M30 88.5L31.9 93.4L38.5 94.6L33.1 97.3L34.1 102.4L29.2 100.2L23.3 103.3L26.3 96.9L22.3 92.3L27.5 92.8Z%22 fill=%22%23ffc42e%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M25 56.7L28 62.3L33.9 63.9L28.8 68.1L30.6 76L24.6 70.7L17.6 74.3L20.5 67.2L14.7 62.3L21.8 61.6Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M32.3 174.5Q33.3 176 32.5 177.4Q31.6 178.9 30.2 179.2Q28.8 179.5 27.5 178.4Q26.2 177.3 26.3 175.8Q26.4 174.4 27.6 173.6Q28.9 172.9 30.1 173Q31.4 173.1 32.3 174.5Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M27.6 142.6Q28 144 27.3 145.3Q26.7 146.6 25.4 147.1Q24.1 147.6 22.9 146.5Q21.7 145.3 21.6 143.8Q21.5 142.4 22.8 141.4Q24.1 140.4 25.6 140.8Q27.2 141.2 27.6 142.6Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M34.3 110.6Q35.1 112 34.4 113.1Q33.8 114.3 32.3 114.8Q30.7 115.3 29.6 114.4Q28.4 113.4 28.4 112Q28.4 110.6 29.6 109.9Q30.7 109.2 32.1 109.2Q33.5 109.3 34.3 110.6Z%22 fill=%22%23ffb3d1%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M28.2 78.5Q28.8 80 28.2 81.5Q27.6 82.9 26.2 83.2Q24.8 83.5 23.7 82.6Q22.6 81.6 22.5 80Q22.5 78.4 23.6 77.4Q24.8 76.5 26.2 76.8Q27.6 77.1 28.2 78.5Z%22 fill=%22%23a9dcf7%22 stroke=%22%232b2233%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M25.7 218.4L29.4 229L40 227.3L32.2 235.7L34 243.1L26.5 239.5L19.5 245.2L20.8 236.2L11.2 231.3L22.3 229.7Z%22 fill=%22%23ffe03a%22 stroke=%22%232b2233%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E")}
+/* 편지 카드 */
+.card{position:relative}
+.card p{position:relative}
+.card.shaped{border:0;border-image:none;border-radius:0;background:none}
+.art{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#done{outline:none;padding-top:max(16px,9vh)}
+#thanks svg{display:block;width:88%;margin:0 auto;overflow:visible;animation:pop .6s cubic-bezier(.3,1.5,.5,1)}
+.bubble{position:relative;width:fit-content;max-width:94%;margin:0 auto 30px;padding:18px 26px 20px;border:2.4px solid #2b2233;border-radius:28px;background:#fff;text-align:center;white-space:pre-line;color:#5c1735;animation:pop .6s .25s cubic-bezier(.3,1.5,.5,1) backwards}
+.bubble h2{font-size:24px;line-height:1.35;margin-bottom:6px;color:#8a1f4b}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-13px;width:22px;height:22px;margin-left:-11px;border:solid #2b2233;border-width:0 2.4px 2.4px 0;background:#fff;transform:rotate(45deg)}
+.mailbox .bubble::after{left:36%}
+.fly{display:flex;flex-direction:column-reverse}.fly .bubble{margin:18px auto 0;border:0;background:none;padding:0}.fly .bubble::after{display:none}
+.float{animation:float 2.4s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(3px)}to{transform:translateY(-5px)}}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+#done-note{margin:16px 0;text-align:center}
+/* 편지지 테두리 그림은 --frame 에 들어 있어요 */
+.card{min-height:560px;border:48px solid transparent;border-image:var(--frame) 180 round;background:linear-gradient(#fff,#fff) border-box center/calc(100% - 8px) calc(100% - 8px) no-repeat;border-radius:46px;color:#8a1f4b;padding:16px 6px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.big{font-size:clamp(21px,7.1vw,29px);line-height:1.3;margin:8px 0 18px}
+.msg{white-space:pre-wrap;font-size:17px;color:#5c1735}
+.from{margin-top:22px}
+
+/* 편지봉투: 무광 아이보리 종이 */
+.stage{--top:240px;--h:61.667cqw;container-type:inline-size;position:relative;transform-origin:50% 350px}
+.env{position:absolute;left:0;width:100%;top:var(--top);height:var(--h);transition:transform .9s ease-in,opacity .7s .2s}
+.env svg{display:block;width:100%;height:100%;overflow:visible}
+.back{z-index:0;border-radius:3px;background:#ead3a8;box-shadow:0 1px 2px rgba(120,70,80,.18),0 14px 28px rgba(150,80,100,.2)}
+.pocket{z-index:2}
+.pocket svg{position:relative}
+.flap{z-index:3;transform-origin:top;transform-style:preserve-3d;transition:transform .7s ease-in-out,opacity .7s .2s}
+.lining,.front{position:absolute;inset:0;transition:opacity .7s .2s}
+.front{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.name{position:absolute;left:21%;right:21%;bottom:7%;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#8a3350;font-size:17px;line-height:1.25}
+.slot{position:relative;z-index:1;clip-path:inset(-20px -20px calc(100% - var(--top) - var(--h) + 20px) -20px)}
+.slot .card{transform:translateY(calc(var(--top) + 20px)) scale(.86);transform-origin:top;transition:transform 1.4s cubic-bezier(.3,.6,.3,1)}
+.slot .card>p{opacity:0;transition:opacity .7s .3s}
+.s3 .slot .card>p{opacity:1}
+.tap{position:absolute;z-index:5;left:0;width:100%;top:var(--top);height:var(--h);border:0;border-radius:4px;background:none;cursor:pointer}
+.guide{position:absolute;left:0;right:0;top:110px;text-align:center;font-size:17px;transition:opacity .3s}
+.guide b{display:block;font-size:26px;line-height:1.4}
+/* 1 흔들림 → 2 뚜껑 열림 → 3 편지 올라옴 → 4 봉투 사라지고 편지 펼쳐짐 */
+.s1 .guide{opacity:0}
+.s1{animation:shake 1.1s ease-in-out}
+@keyframes shake{0%,100%{transform:none}10%,50%{transform:rotate(-3deg) translateX(-5px)}20%,60%{transform:rotate(3deg) translateX(5px)}30%,70%{transform:rotate(-4deg) translateX(-7px)}40%,80%{transform:rotate(4deg) translateX(7px)}90%{transform:rotate(-1.5deg)}}
+.s2 .flap{transform:perspective(900px) rotateX(180deg)}
+.s3 .flap{z-index:0}
+.s3 .slot .card{transform:translateY(20px) scale(.86)}
+.s4 .slot{clip-path:inset(-20px);transition:clip-path .9s ease-in}
+.s4 .slot .card{transform:none;transition-duration:.9s}
+.s4 .back,.s4 .pocket{transform:translateY(300px);opacity:0}
+.s4 .lining,.s4 .front{opacity:0}
+
+fieldset{border:0;padding:0;min-width:0}
+legend{font-weight:700;font-size:15px;padding:0}
+.papers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}
+.papers label{display:block;padding:8px 8px 6px;border:2px solid transparent;border-radius:12px;background:#fff5f8;text-align:center;font-size:14px;cursor:pointer}
+.papers label:has(:checked){border-color:var(--accent);background:#fff}
+.papers label:has(:focus-visible){outline:3px solid #2f6fde;outline-offset:2px}
+.papers input{position:absolute;opacity:0;pointer-events:none}
+.papers svg{display:block;width:64%;margin:0 auto;height:auto;margin-bottom:4px}
+form{display:grid;gap:18px;margin-top:24px}
+label{font-weight:600;font-size:15px}
+input[type=text],textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;color:var(--ink);background:var(--panel)}
+textarea{min-height:120px;resize:vertical}
+.btn{display:block;width:100%;min-height:50px;padding:12px;border:1px solid var(--accent);border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;text-align:center;text-decoration:none;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:default}
+.btn.line{background:#fff5f8;color:var(--accent)}
+:focus-visible{outline:3px solid #2f6fde;outline-offset:2px}
+.note{font-size:14px;color:var(--sub)}
+#result{display:grid;gap:10px;margin-top:20px}
+html{overflow-x:clip}
+#viewer .btn{margin-top:20px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars" aria-hidden="true"></div>
+<main>
+  <section id="maker" hidden>
+    <h1 id="heading">새해 카드 보내기</h1>
+    <div id="preview"></div>
+    <form id="form">
+      <fieldset>
+        <legend>편지지 고르기</legend>
+        <div class="papers" id="papers"></div>
+      </fieldset>
+      <label id="to-row">받는 사람<input type="text" id="to" maxlength="20" placeholder="예: 지수" autocomplete="off"></label>
+      <label>하고 싶은 말<textarea id="msg" maxlength="200" required>올 한 해 고마웠어. 2027년에는 좋은 일만 가득하길 바랄게!</textarea></label>
+      <label>보내는 사람<input type="text" id="from" maxlength="20" autocomplete="off"></label>
+      <button class="btn" id="submit">카드 링크 만들기</button>
+      <p class="note" id="sending" role="status"></p>
+    </form>
+    <div id="result" hidden>
+      <p id="guide-reply" hidden></p>
+      <label>완성된 링크<input type="text" id="url" readonly></label>
+      <button class="btn" id="copy" type="button">링크 복사</button>
+      <button class="btn line" id="share" type="button" hidden>바로 공유하기</button>
+      <a class="btn line" id="open" target="_blank" rel="noopener">받는 화면 확인하기</a>
+      <p class="note" id="status" role="status"></p>
+    </div>
+    <p class="note" id="privacy" style="margin-top:16px">카드 내용은 링크 안에 담겨요. 링크를 가진 사람은 누구나 볼 수 있으니 비밀 이야기는 적지 마세요.</p>
+  </section>
+
+  <section id="done" hidden tabindex="-1">
+    <div id="thanks"></div>
+    <p class="note" id="done-note"></p>
+    <button class="btn line" id="resend" type="button" hidden>링크 다시 보내기</button>
+  </section>
+
+  <section id="viewer" hidden>
+    <div id="received"></div>
+    <a class="btn line" id="again" hidden>나도 카드 보내기</a>
+  </section>
+</main>
+
+<template id="card-tpl">
+  <div class="card">
+    <p class="to"></p>
+    <p class="big">새해 복 많이 받아!</p>
+    <p class="msg"></p>
+    <p class="from"></p>
+  </div>
+</template>
+
+<template id="env-tpl">
+  <div class="stage">
+    <p class="guide"><b>편지가 도착했어요</b>봉투를 눌러 보세요</p>
+    <div class="env back"></div>
+    <div class="slot" aria-hidden="true"></div>
+    <div class="env pocket">
+      <svg viewBox="0 0 360 222" aria-hidden="true"><path d="M0 2.3L184 115.6L0 222ZM360 2.3L176 115.6L360 222Z" fill="#fbf1dc"/><path d="M0 2.3L166 104.8M360 2.3L194 104.8" fill="none" stroke="#2b2233" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M1 219.7L10 191.2Q11 188.1 14 185.8L167 103.3Q180 96.4 193 103.3L346 185.8Q349 188.1 350 191.2L359 219.7Q360 222 357 222H3Q0 222 1 219.7Z" fill="#fff8e9"/><path d="M1 219.7L10 191.2Q11 188.1 14 185.8L167 103.3Q180 96.4 193 103.3L346 185.8Q349 188.1 350 191.2L359 219.7" fill="none" stroke="#2b2233" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 0L1 221Q90 223 180 221.5T359 221L360 0" fill="none" stroke="#2b2233" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <p class="name"></p>
+    </div>
+    <div class="env flap">
+      <div class="lining"><svg viewBox="0 0 360 222" aria-hidden="true"><path d="M0 0L1 3.9L9 28.5Q10 30.8 13 33.1L166 132.6Q180 141.1 194 132.6L347 33.1Q350 30.8 351 28.5L359 3.9L360 0Z" fill="#fffaf0"/><path d="M0 0L1 3.9L9 28.5Q10 30.8 13 33.1L166 132.6Q180 141.1 194 132.6L347 33.1Q350 30.8 351 28.5L359 3.9L360 0V-.4H0Z" transform="translate(180 0) scale(.93 .945) translate(-180 0)" fill="#ead3a8"/><path d="M0 0L1 3.9L9 28.5Q10 30.8 13 33.1L166 132.6Q180 141.1 194 132.6L347 33.1Q350 30.8 351 28.5L359 3.9L360 0" transform="translate(180 0) scale(.93 .945) translate(-180 0)" fill="none" stroke="#2b2233" stroke-width="1.6" stroke-linejoin="round"/><path d="M0 0L1 3.9L9 28.5Q10 30.8 13 33.1L166 132.6Q180 141.1 194 132.6L347 33.1Q350 30.8 351 28.5L359 3.9L360 0" fill="none" stroke="#2b2233" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+      <div class="front"><svg viewBox="0 0 360 222" aria-hidden="true"><path d="M3 0H357Q361 0 359 3.9L351 28.5Q350 30.8 347 33.1L194 132.6Q180 141.1 166 132.6L13 33.1Q10 30.8 9 28.5L1 3.9Q-1 0 3 0Z" fill="#fffaf0"/><path d="M1 3.9L9 28.5Q10 30.8 13 33.1L166 132.6Q180 141.1 194 132.6L347 33.1Q350 30.8 351 28.5L359 3.9" fill="none" stroke="#2b2233" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 .5Q90 -1 180 .5T357 .5" fill="none" stroke="#2b2233" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+    </div>
+    <button type="button" class="tap" aria-label="편지 봉투 열기"></button>
+  </div>
+</template>
+
+<script>
+// ===== 사이트 주인 설정 =====
+const OWNER = '희원';     // 답장 카드를 받을 사람 이름
+const MAILBOX_URL = 'https://script.google.com/macros/s/AKfycbwT5d21qAWApZYlE-qMWYWXVktHElgWdIJHHldg7_waCOkKSSqEkc2aoyOveTXWIMFr/exec';   // 우편함 주소(https://script.google.com/macros/s/.../exec)를 따옴표 안에 넣으면 답장이 자동으로 와요
+// 답장을 보낸 친구에게 보이는 고맙다는 편지
+const THANKS_SCENE = 'cat';   // 그림: 'cat' 고양이, 'mailbox' 우체통, 'fly' 날아가는 편지
+const THANKS_TITLE = '편지 써줘서 고마워!';
+const THANKS_MESSAGE = '하나하나 소중하게 읽을게.\n2027년에도 잘 부탁해!';
+// ============================
+
+const $ = id => document.getElementById(id);
+
+// 한글을 짧은 주소용 문자로 바꾸고, 다시 되돌리는 함수
+function encode(data){
+  const bytes = new TextEncoder().encode(JSON.stringify(data));
+  return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function decode(text){
+  try{
+    const bytes = Uint8Array.from(atob(text.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
+    const d = JSON.parse(new TextDecoder().decode(bytes));
+    if(!Array.isArray(d)) return null;
+    return [String(d[0]||'').slice(0,20), String(d[1]||'').slice(0,200), String(d[2]||'').slice(0,20), d[3] === 'r', PAPERS[d[4]] ? d[4] : 0];
+  }catch(e){ return null; }
+}
+function makeCard(){ return $('card-tpl').content.firstElementChild.cloneNode(true); }
+function fill(card, [to, msg, from]){
+  card.querySelector('.to').textContent = to ? to + '에게' : '';
+  card.querySelector('.msg').textContent = msg;
+  card.querySelector('.from').textContent = from ? from + ' 보냄' : '';
+}
+// ===== 모양 편지지 =====
+// 가로는 항상 360, 세로(h)는 글 길이에 맞춰 늘어나요. pad = 글이 들어갈 자리의 여백 [위, 옆, 아래]
+const INK = 'stroke="#2b2233" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"';
+const flip = art => art + '<g transform="translate(360 0) scale(-1 1)">' + art + '</g>';
+const ball = (x, y, r, color) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" ${INK}/>`;
+// 고양이 얼굴: y = 눈 높이, gap = 가운데에서 눈까지 거리, happy = 웃는 눈
+const catFace = (y, gap, happy) =>
+  flip(happy ? `<path d="M${180-gap-14} ${y+5}Q${180-gap} ${y-15} ${180-gap+14} ${y+5}" fill="none" stroke="#2b2233" stroke-width="4.5" stroke-linecap="round"/>`
+             : `<ellipse cx="${180-gap}" cy="${y}" rx="13" ry="15.500" fill="#2b2233"/>`) +
+  (happy ? '' : [-gap, gap].map(x => `<circle cx="${180+x+4}" cy="${y-6}" r="5.200" fill="#fff"/><circle cx="${180+x-4.5}" cy="${y+6}" r="2.600" fill="#fff"/>`).join('')) +
+  flip(`<ellipse cx="${180-gap-20}" cy="${y+25}" rx="15" ry="9" fill="#ffbdd4"/><path d="M180 ${y+17}Q179 ${y+28} 170 ${y+28}Q163 ${y+28} 162 ${y+21}" fill="none" ${INK}/>`) +
+  `<path d="M174 ${y+10}Q180 ${y+7} 186 ${y+10}Q185 ${y+16} 180 ${y+17}Q175 ${y+16} 174 ${y+10}Z" fill="#ff7fae" ${INK}/>`;
+const PAPERS = [
+  {name:'별', art:h => `<rect x="4" y="4" width="352" height="${h-8}" rx="34" fill="#fff" ${INK}/>` +
+    `<rect x="40" y="40" width="280" height="${h-80}" fill="none" ${INK}/>` +
+    [[40,40],[180,40],[320,40],[40,h/2],[320,h/2],[40,h-40],[180,h-40],[320,h-40]].map(([x,y]) => `<path transform="translate(${x} ${y}) scale(2.3)" d="M0-9 2.6-3.2 8.8-2.6 4.2 1.6 5.5 7.8 0 4.6-5.5 7.8-4.2 1.6-8.8-2.6-2.6-3.2Z" fill="#ffe03a" stroke="#2b2233" stroke-width="1.4" stroke-linejoin="round"/>`).join('')},
+
+  {name:'집', pad:[166,52,116], art:h =>
+    `<path d="M264 84V24H298V108Z" fill="#ffd97a" ${INK}/><path d="M258 16H304V30H258Z" fill="#ff9a3d" ${INK}/>` +
+    `<path d="M34 128H326V${h-14}H34Z" fill="#fffdf6" ${INK}/>` +
+    `<path d="M180 6Q188 6 196 13L346 122Q354 134 342 138H18Q6 134 14 122L164 13Q172 6 180 6Z" fill="#ffa6c8" ${INK}/>` +
+    `<path d="M14 130H346${'a18.44 15 0 0 1-36.9 0'.repeat(9)}Z" fill="#ff7fae" ${INK}/>` +
+    ball(180,80,23,'#bfe6f8') + `<path d="M180 57V103M157 80H203" fill="none" ${INK}/>` +
+    flip(`<path d="M60 ${h-84}H116V${h-40}H60Z" fill="#bfe6f8" ${INK}/><path d="M88 ${h-84}V${h-40}M60 ${h-62}H116" fill="none" ${INK}/><path d="M54 ${h-40}H122V${h-31}H54Z" fill="#ff9a3d" ${INK}/>`) +
+    `<path d="M152 ${h-14}V${h-68}a28 28 0 0 1 56 0V${h-14}Z" fill="#b39bf0" ${INK}/>` + ball(197,h-46,3.6,'#ffe03a') +
+    `<path d="M8 ${h-4}Q4 ${h-20} 22 ${h-17}Q34 ${h-26} 48 ${h-17}H312Q326 ${h-26} 338 ${h-17}Q356 ${h-20} 352 ${h-4}Z" fill="#a5dd86" ${INK}/>`},
+
+  {name:'고양이', pad:[190,50,66], art:h =>
+    `<path d="M318 ${h-52}C362 ${h-58} 344 ${h-112} 346 ${h-140}" fill="none" stroke="#2b2233" stroke-width="22" stroke-linecap="round"/><path d="M318 ${h-52}C362 ${h-58} 344 ${h-112} 346 ${h-140}" fill="none" stroke="#ffc48a" stroke-width="17.2" stroke-linecap="round"/>` +
+    `<path d="M40 82L46 30Q49 8 69 17L128 48Q180 37 232 48L291 17Q311 8 314 30L320 82Q332 108 330 146V${h-68}Q330 ${h-18} 280 ${h-18}H80Q30 ${h-18} 30 ${h-68}V146Q28 108 40 82Z" fill="#fffaf2" ${INK}/>` +
+    flip(`<path d="M61 40Q62 32 69 36L99 52Q76 56 64 74Q58 78 59 70Z" fill="#ffb3cd"/>`) +
+    `<path d="M158 50V64M180 47V70M202 50V64" fill="none" stroke="#ffc48a" stroke-width="11" stroke-linecap="round"/>` + catFace(118, 62) +
+    flip(`<path d="M74 ${h-4}Q58 ${h-6} 62 ${h-24}Q68 ${h-42} 98 ${h-42}Q128 ${h-42} 134 ${h-24}Q138 ${h-6} 122 ${h-4}Z" fill="#fffaf2" ${INK}/><path d="M88 ${h-4}V${h-15}M108 ${h-4}V${h-15}" fill="none" ${INK}/>`)},
+
+  {name:'컵케이크', pad:[182,58,44], art:h =>
+    `<path d="M34 140L50 ${h-20}Q52 ${h-6} 66 ${h-6}H294Q308 ${h-6} 310 ${h-20}L326 140Z" fill="#fff6d3" ${INK}/>` +
+    [70,107,143,180,217,253,290].map(x => `<path d="M${x} 150L${180+(x-180)*.89} ${h-9}" stroke="#f9e7ab" stroke-width="4"/>`).join('') +
+    `<path d="M182 18Q188 4 206 5" fill="none" ${INK}/>` + ball(180,29,16,'#ff5f7e') + `<path d="M172 24Q175 19 181 19" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>` +
+    `<path d="M24 146C-2 130 8 94 42 94C40 62 78 48 104 60C112 36 156 32 180 42C204 32 248 36 256 60C282 48 320 62 318 94C352 94 362 130 336 146Q322 166 304 150Q290 176 268 152Q252 168 234 152Q214 178 194 152Q180 166 162 152Q142 176 124 152Q106 168 90 152Q70 174 56 150Q38 166 24 146Z" fill="#ffa6c8" ${INK}/>` +
+    `<path d="M52 104C92 122 150 118 176 106M108 66C146 84 214 84 250 66M206 118C250 124 290 116 308 102" fill="none" stroke="#ff7fae" stroke-width="4" stroke-linecap="round"/>` +
+    [[74,82,30,'#ffe03a'],[130,98,-40,'#74cbf2'],[150,60,70,'#fff'],[196,92,20,'#ffe03a'],[226,56,-30,'#74cbf2'],[262,92,60,'#fff'],[300,124,-20,'#ffe03a'],[96,134,10,'#fff'],[48,126,-50,'#74cbf2'],[172,134,-20,'#9a7be8'],[240,136,45,'#74cbf2'],[290,80,-60,'#9a7be8']].map(([x,y,a,c]) => `<path transform="translate(${x} ${y}) rotate(${a})" d="M-5 0H5" stroke="#2b2233" stroke-width="8.600" stroke-linecap="round"/><path transform="translate(${x} ${y}) rotate(${a})" d="M-5 0H5" stroke="${c}" stroke-width="5" stroke-linecap="round"/>`).join('')},
+
+  {name:'로봇', pad:[178,60,106], art:h =>
+    `<path d="M180 20V40" fill="none" ${INK}/>` + ball(180,14,9,'#ffe03a') +
+    flip(`<path d="M36 196C10 204 14 250 17 286" fill="none" stroke="#2b2233" stroke-width="19" stroke-linecap="round"/><path d="M36 196C10 204 14 250 17 286" fill="none" stroke="#cfc0f7" stroke-width="14.2" stroke-linecap="round"/>` + ball(17,296,13,'#ffe03a') +
+      `<path d="M82 62H102V98H82Q76 98 76 92V68Q76 62 82 62Z" fill="#ff9cc4" ${INK}/><rect x="86" y="${h-46}" width="62" height="42" rx="12" fill="#cfc0f7" ${INK}/>`) +
+    `<rect x="156" y="118" width="48" height="26" fill="#cfc0f7" ${INK}/><rect x="98" y="34" width="164" height="92" rx="24" fill="#a9dcf5" ${INK}/>` +
+    flip(ball(146,74,15,'#fff') + `<circle cx="149" cy="75" r="7" fill="#2b2233"/><circle cx="151.500" cy="72" r="2.400" fill="#fff"/><ellipse cx="122" cy="98" rx="10" ry="6" fill="#ffb3cd"/>`) +
+    `<path d="M162 99Q180 115 198 99" fill="none" ${INK}/>` +
+    `<rect x="32" y="140" width="296" height="${h-174}" rx="28" fill="#a9dcf5" ${INK}/><rect x="48" y="156" width="264" height="${h-244}" rx="16" fill="#fff" ${INK}/>` +
+    ball(72,h-61,10,'#ff7fae') + ball(100,h-61,10,'#ffe03a') + ball(128,h-61,10,'#8fdcae') + `<rect x="196" y="${h-72}" width="110" height="22" rx="11" fill="#fff" ${INK}/><path d="M208 ${h-61}H226L234 ${h-67}L243 ${h-55}L251 ${h-61}H294" fill="none" stroke="#ff5f98" stroke-width="2.600" stroke-linejoin="round" stroke-linecap="round"/>`}
+];
+// ===== 고맙다는 화면 그림 =====
+const love = (x, y, size, color, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn}) scale(${size})"><path class="float" d="M0 9C-13 0 -12 -10 -5 -10C-2 -10 0 -7 0 -5C0 -7 2 -10 5 -10C12 -10 13 0 0 9Z" fill="${color}" stroke="#2b2233" stroke-width="${2.4/size}" stroke-linejoin="round"/></g>`;
+const letter = (x, y, w, h) => `<g transform="translate(${x} ${y})"><path d="M0 0H${w}V${h}H0Z" fill="#fff8e9" ${INK}/><path d="M0 ${h}L${w*.42} ${h*.48}M${w} ${h}L${w*.58} ${h*.48}" fill="none" ${INK}/><path d="M0 0L${w*.45} ${h*.56}Q${w*.5} ${h*.62} ${w*.55} ${h*.56}L${w} 0Z" fill="#fffdf6" ${INK}/></g>`;
+const SCENES = {
+  cat:
+    `<path d="M262 292C318 296 312 236 316 214" fill="none" stroke="#2b2233" stroke-width="22" stroke-linecap="round"/><path d="M262 292C318 296 312 236 316 214" fill="none" stroke="#ffc48a" stroke-width="17.2" stroke-linecap="round"/>` +
+    `<path d="M104 176C84 226 80 280 92 308Q96 318 110 318H250Q264 318 268 308C280 280 276 226 256 176Z" fill="#fffaf2" ${INK}/>` +
+    `<path d="M74 78L79 26Q82 8 99 16L144 40Q180 32 216 40L261 16Q278 8 281 26L286 78Q300 100 296 130Q286 188 180 190Q74 188 64 130Q60 100 74 78Z" fill="#fffaf2" ${INK}/>` +
+    flip(`<path d="M92 38Q93 29 100 33L122 45Q104 49 95 64Q90 68 91 60Z" fill="#ffb3cd"/>`) +
+    `<path d="M162 42V54M180 39V60M198 42V54" fill="none" stroke="#ffc48a" stroke-width="9.500" stroke-linecap="round"/>` + catFace(112, 52, true) +
+    letter(102, 206, 156, 92) + love(180, 258, 1.7, '#ff7fae') +
+    flip(`<path d="M86 214Q84 196 104 196Q124 197 122 216Q120 232 104 232Q88 231 86 214Z" fill="#fffaf2" ${INK}/><ellipse cx="122" cy="314" rx="27" ry="14" fill="#fffaf2" ${INK}/>`) +
+    love(38, 70, 1.4, '#ff7fae', -14) + love(326, 52, 1.8, '#ffa6c8', 12) + love(28, 172, 1, '#ffe03a', 10) + love(338, 142, 1.1, '#b39bf0', -10),
+  mailbox:
+    `<path d="M40 318Q36 302 58 304Q72 294 88 304H272Q290 294 304 304Q324 302 320 318Z" fill="#a5dd86" ${INK}/><path d="M186 232H212V306H186Z" fill="#e0ad74" ${INK}/>` +
+    `<path d="M132 82H256Q308 82 308 136V236H78V136Q78 82 132 82Z" fill="#ff8fb8" ${INK}/><path d="M78 236V136A54 54 0 0 1 186 136V236Z" fill="#ffc7da" ${INK}/>` +
+    `<path d="M252 158V46" fill="none" ${INK}/><path d="M252 46H298L288 62L298 78H252Z" fill="#ffe03a" ${INK}/>` + ball(252,160,7,'#ffe03a') +
+    [104,160].map(x => `<path d="M${x-10} 150Q${x} 134 ${x+10} 150" fill="none" stroke="#2b2233" stroke-width="4" stroke-linecap="round"/><ellipse cx="${x+(x<130?-6:6)}" cy="166" rx="10" ry="6" fill="#ff9cc4"/>`).join('') +
+    `<path d="M118 164Q132 186 146 164Z" fill="#ff5f7e" ${INK}/><path d="M98 208H166" fill="none" stroke="#2b2233" stroke-width="5" stroke-linecap="round"/>` +
+    `<g transform="rotate(-14 60 60)"><g class="float">${letter(22, 26, 84, 54) + love(64, 58, 1, '#ff7fae')}</g></g><path d="M112 74Q120 84 118 98M92 90Q96 98 92 108" fill="none" ${INK}/>` +
+    love(216, 40, 1.4, '#ffa6c8', 10) + love(334, 118, 1.3, '#ff7fae', -12) + love(36, 196, 1.1, '#b39bf0', -8),
+  fly:
+    `<path d="M10 262C60 300 104 252 74 226C50 210 40 250 82 252C110 252 124 236 134 222" fill="none" stroke="#2b2233" stroke-width="2.6" stroke-dasharray="2 9" stroke-linecap="round"/>` +
+    `<g class="float"><g transform="rotate(-9 190 130)">` +
+    [1,-1].map(m => `<path transform="translate(${m>0?0:380} 0) scale(${m} 1)" d="M112 128C76 134 48 112 44 78C42 62 58 58 68 68C62 46 78 34 92 50C96 34 114 36 116 56L124 104Z" fill="#fff" ${INK}/><path transform="translate(${m>0?0:380} 0) scale(${m} 1)" d="M68 68Q76 92 100 102M92 50Q94 74 110 86" fill="none" ${INK}/>`).join('') +
+    letter(104, 82, 172, 108) + love(190, 144, 2.1, '#ff7fae') + `</g></g>` +
+    [[60,300,1.1],[290,290,1.3],[196,316,.9]].map(([x,y,k]) => `<path transform="translate(${x} ${y}) scale(${k})" d="M-42 16Q-58 14 -52 0Q-46 -10 -34 -6Q-30 -24 -10 -20Q8 -30 20 -12Q36 -16 42 -2Q52 14 34 16Z" fill="#fff" ${INK}/>`).join('') +
+    love(38, 44, 1.5, '#ffa6c8', -14) + love(330, 200, 1.4, '#ffe03a', 12) + love(316, 30, 1.2, '#b39bf0', 10)
+};
+const watcher = new ResizeObserver(list => list.forEach(item => drawPaper(item.target)));
+function drawPaper(card){
+  const paper = PAPERS[card.dataset.paper || 0];
+  const scale = card.offsetWidth / 360;
+  if(!paper.pad || !scale) return;
+  card.style.padding = paper.pad.map(n => Math.round(n * scale) + 'px').join(' ');
+  const h = Math.round(card.offsetHeight / scale);
+  let art = card.querySelector('.art');
+  if(!art){ card.insertAdjacentHTML('afterbegin', '<svg class="art" aria-hidden="true"></svg>'); art = card.firstElementChild; }
+  art.setAttribute('viewBox', '0 0 360 ' + h);
+  art.innerHTML = paper.art(h);
+}
+function setPaper(card, pick){
+  watcher.unobserve(card);
+  card.dataset.paper = pick;
+  card.classList.toggle('shaped', pick > 0);
+  card.style.padding = '';
+  if(pick > 0) watcher.observe(card); else card.querySelector('.art')?.remove();
+}
+// =======================
+const wait = ms => new Promise(done => setTimeout(done, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : ms));
+// 봉투 여는 순서. 숫자(1000 = 1초)를 바꾸면 속도가 달라져요.
+async function openEnvelope(stage){
+  stage.querySelector('.tap').remove();
+  $('stars').classList.add('gone'); // 편지를 열면 배경의 별이 사라져요
+  stage.classList.add('s1'); await wait(1150);
+  stage.classList.add('s2'); await wait(620);
+  stage.classList.add('s3'); await wait(1350);
+  stage.classList.add('s4');
+  await wait(950);
+  stage.querySelectorAll('.env,.guide').forEach(el => el.remove());
+  const slot = stage.querySelector('.slot');
+  slot.removeAttribute('aria-hidden');
+  slot.tabIndex = -1; slot.style.outline = 'none';
+  slot.focus({preventScroll:true});
+}
+
+// 별 뿌리기. 색이나 개수(count)를 바꿔도 돼요.
+// 손그림 모양들 (별, 점, 달팽이). "C" 자리에 색이 들어가요.
+const doodles = [
+  '<path d="M-1.5 -9.8L2.1 -3.7L8.7 -4.7L3.7 0.9L6.3 6.8L0.8 4L-4.2 9.5L-3.8 1.8L-10.1 -2.5L-2.6 -2.6Z" fill="C" stroke="#2b2233" stroke-width="1.3" stroke-linejoin="round"/>',
+  '<path d="M1.7 -8.6L2.8 -2.6L10.4 -0.9L4.2 2L4.3 7.4L-0.7 3.9L-6.5 6.5L-4.6 0.4L-7.5 -4.6L-2.2 -4.1Z" fill="C" stroke="#2b2233" stroke-width="1.3" stroke-linejoin="round"/>',
+  '<path d="M2.9 -7.5L3.2 -2L8.7 0.8L3.5 2.6L1.4 8L-1.3 3.8L-8.3 5.9L-3.6 -0.2L-6.6 -5L-1.2 -4Z" fill="C" stroke="#2b2233" stroke-width="1.3" stroke-linejoin="round"/>',
+  '<path d="M3.3 -1.5Q4.3 0 3.4 1.7Q2.5 3.5 0.8 3.6Q-0.9 3.7 -2.4 2.8Q-3.9 1.8 -3.7 -0Q-3.5 -1.9 -2.1 -2.6Q-0.8 -3.4 0.7 -3.2Q2.3 -2.9 3.3 -1.5Z" fill="C" stroke="#2b2233" stroke-width="1.3"/>',
+  '<path d="M0.6 0.3L0.5 0.8L0 1.3L-0.7 1.4L-1.6 1L-2.2 0.2L-2.3 -1L-1.7 -2.2L-0.4 -3.1L1.3 -3.1L2.9 -2.3L3.9 -0.7L4.1 1.4L3.1 3.4L1.1 4.8L-1.4 5L-3.9 3.9L-5.6 1.6L-5.9 -1.4L-4.7 -4.3L-2.1 -6.4L1.3 -6.9L4.7 -5.6L7.1 -2.8L7.8 1.1L6.6 4.9L3.5 7.8" fill="none" stroke="#2b2233" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
+  '<path d="M2.8 -1.4Q3.5 0 2.6 1.1Q1.7 2.2 0.5 2.6Q-0.8 3.1 -2 2.2Q-3.2 1.3 -2.9 0Q-2.6 -1.2 -1.7 -2.2Q-0.7 -3.1 0.7 -2.9Q2.2 -2.8 2.8 -1.4Z" fill="C" stroke="#2b2233" stroke-width="1.3"/>'
+];
+function scatterStars(count){
+  const colors = ['#ff7fae','#ffe03a','#74cbf2','#9a7be8','#63d1a4','#ff9a3d','#ffffff'];
+  const rand = (a, b) => a + Math.random() * (b - a);
+  for(let n = 0; n < count; n++){
+    const star = document.createElement('i');
+    const time = rand(11, 22);
+    const set = {x:((n + rand(.1,.9)) / count * 100) + '%', y:rand(2,94) + 'vh', s:rand(17,32) + 'px', r:rand(-40,40) + 'deg', d:time + 's', w:-rand(0,time) + 's', p:rand(2.5,5) + 's', m:rand(-50,50) + 'px'};
+    for(const k in set) star.style.setProperty('--' + k, set[k]);
+    star.innerHTML = '<svg viewBox="-12 -12 24 24">' + doodles[[0,1,3,2,0,4,1,5,2][n % 9]].replace('"C"', '"' + colors[n * 3 % colors.length] + '"') + '</svg>';
+    $('stars').append(star);
+  }
+}
+scatterStars(location.hash.length > 1 && !location.hash.startsWith('#reply') ? 30 : 16);
+
+// 답장 카드를 희원의 우편함(구글 시트)으로 보내기
+async function deliver(url, [to, msg, from]){
+  try{
+    const answer = await fetch(MAILBOX_URL, {method:'POST', body:JSON.stringify({from, msg, url})});
+    return (await answer.json()).ok === true;
+  }catch(e){ return false; }
+}
+
+const base = location.href.split('#')[0];
+// 주소 끝이 #reply 면 답장 쓰는 화면, 카드 내용이 있으면 받는 화면, 아무것도 없으면 희원이 카드를 만드는 화면
+const replying = location.hash.startsWith('#reply');
+const received = !replying && location.hash.length > 1 ? decode(location.hash.slice(1)) : null;
+
+if(received){
+  // 받는 화면
+  $('viewer').hidden = false;
+  const card = makeCard();
+  fill(card, received);
+  const stage = $('env-tpl').content.firstElementChild.cloneNode(true);
+  stage.querySelector('.slot').append(card);
+  stage.querySelector('.name').textContent = received[0] ? received[0] + '에게' : '';
+  $('received').append(stage);
+  setPaper(card, received[4]);
+  // 답장 화면으로 이어지는 버튼. 편지를 받은 사람 이름이 '보내는 사람'에 미리 채워져요.
+  $('again').href = base + '#reply=' + encode([received[0]]);
+  stage.querySelector('.tap').addEventListener('click', async () => { await openEnvelope(stage); $('again').hidden = received[3]; });
+}else{
+  // 만드는 화면
+  document.title = '새해 카드 보내기';
+  $('maker').hidden = false;
+  const card = makeCard();
+  $('preview').append(card);
+  // 편지지 고르는 칸
+  PAPERS.forEach((paper, n) => {
+    const label = document.createElement('label');
+    label.innerHTML = '<input type="radio" name="paper"><svg viewBox="-4 -4 368 468" aria-hidden="true">' + paper.art(460) + '</svg>';
+    label.firstChild.value = n;
+    label.firstChild.checked = n === 0;
+    label.append(paper.name);
+    $('papers').append(label);
+  });
+  if(replying){
+    const name = decode(location.hash.slice('#reply='.length));
+    document.title = OWNER + '에게 카드 보내기';
+    $('heading').textContent = OWNER + '에게 카드 보내기';
+    $('to-row').hidden = true;
+    $('to').value = OWNER;
+    $('msg').value = '';
+    $('msg').placeholder = OWNER + '에게 하고 싶은 말을 적어 주세요';
+    $('from').value = name ? name[0] : '';
+    $('from').required = true;
+    $('submit').textContent = OWNER + '에게 보내기';
+    $('guide-reply').textContent = '이제 이 링크를 ' + OWNER + '에게 보내 주세요. 링크를 보내야 카드가 전달돼요.';
+    $('guide-reply').hidden = false;
+    $('share').textContent = OWNER + '에게 링크 보내기';
+    if(MAILBOX_URL) $('privacy').textContent = '보내기를 누르면 이름과 적은 내용이 ' + OWNER + '에게 전달돼요.';
+  }else{
+    $('from').value = OWNER;
+  }
+  const read = () => [$('to').value.trim(), $('msg').value.trim(), $('from').value.trim(), replying ? 'r' : '', Number(document.querySelector('[name=paper]:checked').value)];
+  const preview = () => { const now = read(); if(!now[1]) now[1] = '여기에 적은 말이 보여요'; fill(card, now); if(+card.dataset.paper !== now[4]) setPaper(card, now[4]); };
+  preview();
+  $('form').addEventListener('input', () => { preview(); $('result').hidden = true; });
+  $('form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const url = base + '#' + encode(read());
+    if(replying && MAILBOX_URL){
+      $('submit').disabled = true;
+      $('sending').textContent = '보내는 중이에요…';
+      const ok = await deliver(url, read());
+      $('submit').disabled = false;
+      $('sending').textContent = '';
+      if(ok) return finish('카드가 ' + OWNER + '에게 잘 전달됐어요.');
+      $('guide-reply').textContent = '자동으로 보내지 못했어요. 대신 이 링크를 ' + OWNER + '에게 직접 보내 주세요.';
+    }
+    $('url').value = url;
+    $('open').href = url;
+    // 우편함이 없을 때: 버튼 한 번으로 휴대폰 공유창을 바로 열어요
+    if(replying && !MAILBOX_URL && navigator.share){
+      try{ await navigator.share({title:'새해 편지가 도착했어요', url}); return finish('혹시 아직 못 보냈다면 다시 보낼 수 있어요.', true); }catch(error){}
+    }
+    $('status').textContent = '';
+    $('share').hidden = !navigator.share;
+    $('result').hidden = false;
+    $('result').scrollIntoView({block:'nearest'});
+  });
+  // 고맙다는 편지 보여 주기
+  function finish(note, again){
+    $('thanks').className = THANKS_SCENE;
+    $('thanks').innerHTML = '<div class="bubble"><h2></h2><p></p></div><svg viewBox="0 0 360 326" aria-hidden="true">' + SCENES[THANKS_SCENE] + '</svg>';
+    $('thanks').querySelector('h2').textContent = THANKS_TITLE;
+    $('thanks').querySelector('p').textContent = THANKS_MESSAGE;
+    $('done-note').textContent = note;
+    $('resend').hidden = !again;
+    $('maker').hidden = true;
+    $('done').hidden = false;
+    $('done').focus({preventScroll:true});
+    scrollTo(0, 0);
+  }
+  $('resend').addEventListener('click', () => navigator.share({title:'새해 편지가 도착했어요', url:$('url').value}).catch(() => {}));
+  $('copy').addEventListener('click', async () => {
+    try{
+      await navigator.clipboard.writeText($('url').value);
+      $('status').textContent = '복사했어요. 카톡이나 DM에 붙여넣으세요.';
+    }catch(e){
+      $('url').focus(); $('url').select();
+      $('status').textContent = '자동 복사가 막혀 있어요. 선택된 링크를 직접 복사해 주세요.';
+    }
+  });
+  $('share').addEventListener('click', () => navigator.share({title:'새해 편지가 도착했어요', url:$('url').value}).catch(() => {}));
+}
+window.addEventListener('hashchange', () => location.reload());
+</script>
+</body>
+</html>
