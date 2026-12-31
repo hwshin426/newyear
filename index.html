@@ -24,7 +24,7 @@ body{font-weight:700;font-family:'BookkGothic',"Apple SD Gothic Neo","Malgun Got
 .stars svg{display:block;width:100%;height:100%;transform:rotate(var(--r));animation:spin var(--p) ease-in-out infinite alternate}
 @keyframes fall{from{transform:translate3d(0,-8vh,0)}to{transform:translate3d(var(--m),108vh,0)}}
 @keyframes spin{from{transform:translateX(-12px) rotate(-40deg)}to{transform:translateX(12px) rotate(70deg)}}
-.listen{display:flex;align-items:center;justify-content:center;gap:4px;width:fit-content;margin:10px auto 0;padding:3px 14px 3px 9px;border:2px solid #2b2233;border-radius:20px;background:#fff;font-size:14px}
+.listen{display:flex;align-items:center;justify-content:center;gap:4px;width:fit-content;margin:6px auto 0;font-size:14px;color:var(--sub)}
 .note-icon{width:22px;height:22px;animation:sway .9s ease-in-out infinite alternate}
 #sound{position:fixed;z-index:5;top:10px;right:10px;display:flex;align-items:center;height:44px;padding:0 6px;border:2px solid #2b2233;border-radius:22px;background:#fff;color:#5c1735;font:inherit;font-size:14px;cursor:pointer}
 #sound[hidden]{display:none}
@@ -55,7 +55,7 @@ h1{font-size:20px;line-height:1.4;margin-bottom:16px;text-align:center}
 .float{animation:float 2.4s ease-in-out infinite alternate}
 @keyframes float{from{transform:translateY(3px)}to{transform:translateY(-5px)}}
 @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
-#done-note{margin:16px 0;text-align:center}
+#done-note{width:fit-content;margin:16px auto;padding:6px 18px;border:2.4px solid #2b2233;border-radius:24px;background:#fff;text-align:center}
 .card{min-height:560px;color:#8a1f4b;padding:16px 6px;display:flex;flex-direction:column;justify-content:center;text-align:center}
 .big{font-size:clamp(21px,7.1vw,29px);line-height:1.3;margin:8px 0 18px}
 .msg{white-space:pre-wrap;font-size:17px;color:#5c1735}
@@ -71,6 +71,7 @@ h1{font-size:20px;line-height:1.4;margin-bottom:16px;text-align:center}
 .flap{z-index:3;transform-origin:top;transform-style:preserve-3d;transition:transform .7s ease-in-out,opacity .7s .2s}
 .lining,.front{position:absolute;inset:0;transition:opacity .7s .2s}
 .front{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.name:empty{display:none}
 .name{position:absolute;left:21%;right:21%;bottom:7%;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#8a3350;font-size:17px;line-height:1.25}
 .slot{position:relative;z-index:1;clip-path:inset(-20px -20px calc(100% - var(--top) - var(--h) + 20px) -20px)}
 .slot .card{transform:translateY(calc(var(--top) + 20px)) scale(.86);transform-origin:top;transition:transform 1.4s cubic-bezier(.3,.6,.3,1)}
@@ -78,10 +79,11 @@ h1{font-size:20px;line-height:1.4;margin-bottom:16px;text-align:center}
 .s3 .slot .card>p{opacity:1}
 .tap:disabled{cursor:default}
 .tap{position:absolute;z-index:5;left:0;width:100%;top:var(--top);height:var(--h);border:0;border-radius:4px;background:none;cursor:pointer}
-.guide{position:absolute;left:0;right:0;top:110px;text-align:center;font-size:17px;transition:opacity .3s}
+.guide{position:absolute;left:50%;bottom:calc(100% - var(--top) + 22px);transform:translateX(-50%);width:max-content;max-width:94%;padding:14px 28px 13px;border:2.4px solid #2b2233;border-radius:24px;background:#fff;text-align:center;font-size:17px;transition:opacity .3s}
 .guide b{display:block;font-size:26px;line-height:1.4}
 /* 1 흔들림 → 2 뚜껑 열림 → 3 편지 올라옴 → 4 봉투 사라지고 편지 펼쳐짐 */
 .s1 .guide{opacity:0}
+.wait{animation:shake 1.1s ease-in-out infinite}
 .s1{animation:shake 1.1s ease-in-out}
 @keyframes shake{0%,100%{transform:none}10%,50%{transform:rotate(-3deg) translateX(-5px)}20%,60%{transform:rotate(3deg) translateX(5px)}30%,70%{transform:rotate(-4deg) translateX(-7px)}40%,80%{transform:rotate(4deg) translateX(7px)}90%{transform:rotate(-1.5deg)}}
 .s2 .flap{transform:perspective(900px) rotateX(180deg)}
@@ -100,7 +102,9 @@ legend{font-weight:700;font-size:15px;padding:0}
 .papers label:has(:focus-visible){outline:3px solid #2f6fde;outline-offset:2px}
 .papers input{position:absolute;opacity:0;pointer-events:none}
 .papers svg{display:block;width:64%;margin:0 auto;height:auto;margin-bottom:4px}
-form{display:grid;gap:18px;margin-top:24px}
+.panel{margin-top:20px;padding:20px 16px;border:2.4px solid #2b2233;border-radius:24px;background:#fff}
+form{display:grid;gap:18px}
+#maker h1{width:fit-content;margin:0 auto 16px;padding:7px 22px;border:2.4px solid #2b2233;border-radius:24px;background:#fff}
 label{font-weight:600;font-size:15px}
 input[type=text],textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;color:var(--ink);background:var(--panel)}
 textarea{min-height:120px;resize:vertical}
@@ -122,6 +126,7 @@ html{overflow-x:clip}
   <section id="maker" hidden>
     <h1 id="heading">새해 카드 보내기</h1>
     <div id="preview"></div>
+    <div class="panel">
     <form id="form">
       <fieldset>
         <legend>편지지 고르기</legend>
@@ -142,6 +147,7 @@ html{overflow-x:clip}
       <p class="note" id="status" role="status"></p>
     </div>
     <p class="note" id="privacy" style="margin-top:16px">링크를 가진 사람은 누구나 볼 수 있으니 비밀 이야기는 적지 마세요.</p>
+    </div>
   </section>
 
   <section id="done" hidden tabindex="-1">
@@ -468,23 +474,30 @@ if(received){
   stage.querySelector('.slot').append(card);
   $('received').append(stage);
   if(!MUSIC) stage.querySelector('.listen').remove();
-  const ready = data => {
+  const tap = stage.querySelector('.tap');
+  // 짧은 링크면 내용을 뒤에서 가져와요. 그동안에도 화면은 똑같이 보여요.
+  const letter = (short ? fetchCard(tail) : Promise.resolve(received)).then(data => {
+    if(!data){
+      stage.querySelector('.guide').innerHTML = '<b>편지를 못 가져왔어요</b>인터넷을 확인하고 새로고침해 주세요';
+      return null;
+    }
     fill(card, data);
     setPaper(card, data[4]);
     stage.querySelector('.name').textContent = data[0] ? data[0] + '에게' : '';
     // 답장 화면으로 이어지는 버튼. 편지를 받은 사람 이름이 '보내는 사람'에 미리 채워져요.
     $('again').href = base + '#reply=' + encode([data[0]]);
-    stage.querySelector('.tap').addEventListener('click', async () => { await openEnvelope(stage); $('again').hidden = data[3]; });
-  };
-  if(short){
-    const guide = stage.querySelector('.guide'), tap = stage.querySelector('.tap'), hello = guide.innerHTML;
-    guide.innerHTML = '<b>편지가 오고 있어요</b>잠깐만 기다려 주세요';
+    return data;
+  });
+  tap.addEventListener('click', async () => {
     tap.disabled = true;
-    fetchCard(tail).then(data => {
-      if(data){ guide.innerHTML = hello; tap.disabled = false; ready(data); }
-      else guide.innerHTML = '<b>편지를 못 가져왔어요</b>인터넷을 확인하고 새로고침해 주세요';
-    });
-  }else ready(received);
+    startMusic();
+    stage.classList.add('wait');   // 내용이 아직 안 왔으면 올 때까지 봉투가 흔들려요
+    const data = await letter;
+    stage.classList.remove('wait');
+    if(!data) return;
+    await openEnvelope(stage);
+    $('again').hidden = data[3];
+  });
 }else{
   // 만드는 화면
   document.title = '새해 카드 보내기';
